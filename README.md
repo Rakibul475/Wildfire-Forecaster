@@ -1,5 +1,7 @@
 # Wildfire hotspot forecaster
 
+[![Run](https://github.com/Rakibul475/Wildfire-Forecaster/actions/workflows/run.yml/badge.svg)](https://github.com/Rakibul475/Wildfire-Forecaster/actions/workflows/run.yml)
+
 Forecasts which parts of California will have active fire **next week**, from 12 years of real NASA satellite fire detections, and checks whether machine learning beats the two free baselines a fire agency already has: "what's burning now" and "what usually burns this time of year".
 
 ## Data
