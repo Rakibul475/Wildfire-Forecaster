@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,brier,pr_auc_new_fires,share_of_fires_in_top20_watchlist
+Persistence (burning now),0.671,0.208,0.101,0.055,0.291
+Climatology (seasonal history),0.842,0.368,0.064,0.216,0.332
+Gradient boosting,0.852,0.436,0.06,0.238,0.367
