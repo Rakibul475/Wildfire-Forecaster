@@ -19,3 +19,5 @@ jobs:
         run: python forecast.py
       - name: Check results were written
         run: ls -l *.csv *.png
+      - name: Test the AI assistant (no API key needed)
+        run: pytest -q

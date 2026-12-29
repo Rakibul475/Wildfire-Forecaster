@@ -47,6 +47,16 @@ python fetch_firms.py --bbox -124,41,-116,49   # another region (west,south,east
 
 Outputs: `metrics.csv`, `test_predictions.csv` (weekly risk for every cell) and `forecast.png`.
 
+## Ask the results questions (AI assistant)
+
+`ask.py` answers plain-English questions about the forecast with the Claude API and tool use: the model calls Python functions that read `metrics.csv` and `test_predictions.csv`, so every number comes from the real results. See [ASSISTANT.md](ASSISTANT.md) for how it works.
+
+```bash
+pytest                                  # tests run without an API key
+ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
+python ask.py "What did the model expect for the week of 2024-07-22, and what happened?"
+```
+
 ## Limits
 
 MODIS detects fires, including prescribed burns and agricultural burning, not just wildfires. It sees nothing under thick smoke or cloud, and it can't see the conditions that cause new fires. Adding weather (temperature, humidity, wind), vegetation dryness and lightning data would be the biggest improvement.
